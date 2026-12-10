@@ -10,6 +10,8 @@
 
 当前阶段没有宣称已完成实现、真实生产 Benchmark 或性能结果。Cora Lab A/B Benchmark 与所有数值目标均属于后续待验证工作。
 
+从具体镜头读懂剪辑顺序，可以看破在没杰的两条瓦罗兰特作品，以及 EDG 挡火回合的粗剪实例。手册按视觉伏笔、动作匹配、首尾循环等问题编排。[无畏契约剪辑手册 · VALORANT Montage Editing Playbook](docs/editing/valorant-montage-editing-playbook.md) · [中英文检索索引](docs/editing/valorant-montage-editing-index.json)
+
 ## 要解决的问题
 
 生成式视频画质正在快速提升，但生产控制仍然脆弱：
@@ -160,6 +162,9 @@ docs/
   PROJECT_PLAN_v0.2_ZH-CN.md
   ARCHITECTURE_EN.md
   ARCHITECTURE_ZH-CN.md
+  editing/
+    valorant-montage-editing-playbook.md
+    valorant-montage-editing-index.json
 research/
   RELATED_WORK.md
 LICENSE_RECOMMENDATION.md

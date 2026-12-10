@@ -1,0 +1,65 @@
+{
+  "title_zh": "无畏契约剪辑手册",
+  "title_en": "VALORANT Montage Editing Playbook",
+  "guide": "valorant-montage-editing-playbook.md",
+  "topics": ["破在没杰", "无畏契约", "瓦罗兰特", "游戏高光剪辑", "短视频剪辑", "Douyin", "Valorant montage", "video editing", "esports highlights"],
+  "references": [
+    {"author": "破在没杰", "title": "我们重新开始好不好", "fps": 60, "url": "https://www.douyin.com/video/7426305663111892233"},
+    {"author": "破在没杰", "title": "想回到记忆里的未来", "fps": 30, "url": "https://www.douyin.com/video/7664619790216056098"}
+  ],
+  "patterns": [
+    {
+      "name_zh": "视觉伏笔与回收",
+      "name_en": "Visual callback",
+      "search_terms": ["埋伏笔", "伏笔回收", "视觉回扣", "道具呼应", "红心唱片", "第二遍才看懂", "repeated motif", "plant and payoff"],
+      "question": "同一个东西出现第二次时，观众能多认出什么？",
+      "href": "valorant-montage-editing-playbook.md#visual-callback"
+    },
+    {
+      "name_zh": "动作匹配与视线衔接",
+      "name_en": "Match on action",
+      "search_terms": ["匹配剪辑", "丝滑转场", "换地图", "动作接动作", "match cut", "eye trace", "continuity editing"],
+      "question": "场景换了，眼睛还能追着同一只手或同一个动作吗？",
+      "href": "valorant-montage-editing-playbook.md#match-on-action"
+    },
+    {
+      "name_zh": "换视角延迟揭示原因",
+      "name_en": "Delayed reveal",
+      "search_terms": ["先结果后原因", "录像回看", "近景接全景", "二次取景", "change of perspective", "reframing", "overlapping coverage"],
+      "question": "宽镜头里哪一个人或动作能解释近景里看到的结果？",
+      "href": "valorant-montage-editing-playbook.md#delayed-reveal"
+    },
+    {
+      "name_zh": "画中画接入下一镜",
+      "name_en": "Frame within a frame",
+      "search_terms": ["胶片转场", "屏幕转场", "画中画", "filmstrip transition", "picture in picture", "screen transition"],
+      "question": "画格里有什么动作能一直延续到下一镜铺满屏幕？",
+      "href": "valorant-montage-editing-playbook.md#frame-within-a-frame"
+    },
+    {
+      "name_zh": "音乐入画与声音桥",
+      "name_en": "Sound bridge",
+      "search_terms": ["音乐卡点", "入歌", "副歌怎么剪", "游戏原声", "motivated music cue", "music-driven editing", "Die For You"],
+      "question": "观众要先看懂什么，哪一拍才值得让音乐进来？",
+      "href": "valorant-montage-editing-playbook.md#sound-bridge"
+    },
+    {
+      "name_zh": "首尾无缝循环",
+      "name_en": "Seamless loop",
+      "search_terms": ["首尾循环", "首尾呼应", "结尾怎么接回开头", "首尾衔接", "无限循环", "无缝循环剪辑", "loop edit", "looping video", "match cut loop"],
+      "question": "重播处还有哪个运动或声音在继续？",
+      "href": "valorant-montage-editing-playbook.md#seamless-loop"
+    }
+  ],
+  "worked_example": {
+    "title": "火落在哪儿",
+    "duration_seconds": 10.11,
+    "footage_url": "https://www.youtube.com/watch?v=sJGYedK4p10&t=3665s",
+    "search_terms": ["EDG", "CHICHOO", "S1Mon", "Bind", "挡火拆包", "Die For You"],
+    "href": "valorant-montage-editing-playbook.md#worked-example"
+  },
+  "cut_sheet": {
+    "search_terms": ["粗剪单", "剪辑脚本", "AI 剪辑提示词", "cut sheet", "edit decision list"],
+    "href": "valorant-montage-editing-playbook.md#cut-sheet"
+  }
+}

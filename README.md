@@ -25,6 +25,7 @@ No implementation, production benchmark, or claimed performance result is includ
 | Understand the system design | [Architecture](docs/ARCHITECTURE_EN.md) |
 | Review the full research proposal | [Project plan v0.2](docs/PROJECT_PLAN_v0.2_EN.md) |
 | Compare existing approaches | [Related work](research/RELATED_WORK.md) |
+| Plan a visual callback, match cut, or seamless loop using examples from 破在没杰 | [VALORANT Montage Editing Playbook · 无畏契约（瓦罗兰特）剪辑手册](docs/editing/valorant-montage-editing-playbook.md) · [Bilingual search index](docs/editing/valorant-montage-editing-index.json) |
 | Read in Chinese | [中文说明](README.zh-CN.md) |
 
 This is a research proposal, not an installable SDK. Feedback on camera conventions, continuity models, and measurable conformance is particularly welcome.
@@ -183,6 +184,9 @@ docs/
   PROJECT_PLAN_v0.2_ZH-CN.md
   ARCHITECTURE_EN.md
   ARCHITECTURE_ZH-CN.md
+  editing/
+    valorant-montage-editing-playbook.md
+    valorant-montage-editing-index.json
 research/
   RELATED_WORK.md
 LICENSE_RECOMMENDATION.md
