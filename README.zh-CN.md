@@ -1,14 +1,16 @@
 # 生成式影视控制层
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) · [架构说明](docs/ARCHITECTURE_ZH-CN.md) · [相关研究](research/RELATED_WORK.md) · [LOST FRAME](https://lostframe.site/zh/)
 
-> 一套位于导演意图与生成式视频系统之间、模型无关的影视生产控制层研究架构。
+导演指定的一条相机轨迹，到了生成视频模型这一端，还能保留多少？本仓库收录 v0.2 影视生产控制层研究方案，以及可直接运行的镜头约束预检工具 **Shot Check**。完整生产系统与 Cora Lab 基准测试仍处于提案阶段。
 
-**当前状态：Research / Architecture Ready — Implementation Deferred（研究与架构已就绪，实施暂缓）**
+## 体验 Shot Check
 
-本仓库公开《Control Layer for Generative Filmmaking》v0.2 项目方案。它不是一个新的视频基础模型，也不是已经验证的产品。它描述的是一套可能的生产系统：保存影视生产状态，把导演意图转换为显式控制，为不同生成 Provider 编译控制包，并衡量生成结果与镜头设计之间的符合程度。
+用同一份镜头清单切换两种模拟能力配置，查看相机轨迹被阻断或获原生支持的具体原因。网页和命令行会输出相同的逐项判断。
 
-当前阶段没有宣称已完成实现、真实生产 Benchmark 或性能结果。Cora Lab A/B Benchmark 与所有数值目标均属于后续待验证工作。
+[在线体验](https://yct8964-web.github.io/control-layer-for-generative-filmmaking/) · [命令行快速入门](examples/shot-check/README.zh-CN.md) · [完整方案](docs/PROJECT_PLAN_v0.2_ZH-CN.md)
+
+![Shot Check 对同一条相机运动进行能力预检](examples/shot-check/demo.gif)
 
 从具体镜头读懂剪辑顺序，可以看破在没杰的两条瓦罗兰特作品，以及 EDG 挡火回合的粗剪实例。手册按视觉伏笔、动作匹配、首尾循环等问题编排。[无畏契约剪辑手册 · VALORANT Montage Editing Playbook](docs/editing/valorant-montage-editing-playbook.md) · [中英文检索索引](docs/editing/valorant-montage-editing-index.json)
 
@@ -129,7 +131,7 @@ MVP 被定义为生产 A/B Benchmark，而不是“做出一个好看的 Demo”
 
 ## Roadmap
 
-由于 Provider 能力仍在快速变化，项目目前主动暂缓实施。未来若恢复，候选顺序为：
+Shot Check 已可独立运行。由于供应方能力仍在变化，完整系统的候选实施顺序如下。
 
 1. **M0 — 基础：** ID、版本、坐标/时间 ADR、typed schemas、Scene Timeline、SQLite 与 golden fixtures。
 2. **M1 — Blender Runtime：** Camera 往返、Staging、粗 rig、IK/Contact 与控制通道渲染。
@@ -144,7 +146,7 @@ v0.2 中的 12 周只是候选规划框架，不是已经承诺的排期。
 
 我选择公开这份方案，因为对我而言，这些思路并不只是一个需要占有的商业点子，而是我所领受、也愿意分享出来继续被验证、修正和发展的东西。希望它能对正在探索生成式影视未来工作流的人有所帮助。
 
-现在公开，也能诚实地表达项目状态：研究与系统架构已可讨论，但实现与真实生产证据仍然暂缓。况且我有什么不是领受的呢？白白地得来，也要白白地舍去。。。
+现在公开，也能诚实地表达项目状态：研究与系统架构已可讨论，完整系统与真实生产验证仍属于后续工作。况且我有什么不是领受的呢？白白地得来，也要白白地舍去。。。
 
 ## Related Work
 
@@ -167,6 +169,8 @@ docs/
     valorant-montage-editing-index.json
 research/
   RELATED_WORK.md
+examples/shot-check/   # 网页、命令行、示例清单与许可
+tests/                 # 决策与命令行测试
 LICENSE_RECOMMENDATION.md
 ```
 
@@ -177,20 +181,8 @@ LICENSE_RECOMMENDATION.md
 - [Architecture — English](docs/ARCHITECTURE_EN.md)
 - [架构说明 — 中文](docs/ARCHITECTURE_ZH-CN.md)
 
-## License 建议
+## 许可与反馈
 
-当前仓库包没有擅自写入正式 License。建议未来采用：
+原始研究文档的授权状态见[许可建议](LICENSE_RECOMMENDATION.md)。本次新增的 Shot Check 示例目录采用 [Apache-2.0](examples/shot-check/LICENSE)。根目录 ZIP 保存的是 v0.2 历史研究包。
 
-- 文档与图示：**CC BY 4.0**；
-- 如果开始实现代码：**Apache License 2.0**。
-
-这种双许可证结构既保留公开研究的署名要求，也让未来代码拥有带明确专利授权的常见宽松许可证。详情见 [LICENSE_RECOMMENDATION.md](LICENSE_RECOMMENDATION.md)。只有在仓库所有者确认后，才应加入正式 `LICENSE` 文件。
-
-## 建议的 GitHub 信息
-
-- **仓库名：** `control-layer-for-generative-filmmaking`
-- **Description：** `Research architecture for a provider-agnostic control, continuity, and conformance layer for generative filmmaking.`
-- **Visibility：** Public
-- **Topics：** `generative-video`、`filmmaking`、`blender`、`previs`、`camera-control`、`continuity`、`production-pipeline`、`ai-video`
-
-欢迎通过讨论、证据、实验、批评和纠错参与。请明确区分 verified behavior 与 proposed design，不要把 Provider 的宣传表述包装成本项目已经测得的 Conformance 结果。
+欢迎提交镜头意图、硬约束和实际能力差异，便于其他人复现。[提交控制案例](https://github.com/yct8964-web/control-layer-for-generative-filmmaking/issues/new?template=control.yml)

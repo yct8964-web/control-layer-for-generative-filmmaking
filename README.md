@@ -1,22 +1,16 @@
-<div align="center">
-
 # Control Layer for Generative Filmmaking
 
-**From director intent to verifiable shot control.**
+[简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE_EN.md) · [Related work](research/RELATED_WORK.md) · [LOST FRAME](https://lostframe.site)
 
-![Status](https://img.shields.io/badge/status-research-black) ![Version](https://img.shields.io/badge/architecture-v0.2-555555)
+How does a director's required camera move survive the handoff to a video model? This repository contains the v0.2 research architecture and **Shot Check**, a runnable preflight experiment. The wider production system and Cora Lab benchmark remain proposals.
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE_EN.md) · [Related work](research/RELATED_WORK.md) · [LOST FRAME](https://lostframe.site)
+## Try Shot Check
 
-</div>
+Check the same shot against two mock capability manifests. One blocks the required camera path. The other declares native support. The browser and command line return the same per-control decisions.
 
-> A research architecture for a provider-agnostic production control layer between director intent and generative video systems.
+[Open the demo](https://yct8964-web.github.io/control-layer-for-generative-filmmaking/) · [CLI quick start](examples/shot-check/README.md) · [中文指南](examples/shot-check/README.zh-CN.md)
 
-**Status: Research / Architecture Ready — Implementation Deferred**
-
-This repository publishes the v0.2 project plan for a proposed **Control Layer for Generative Filmmaking**. It is not a new video foundation model and it is not a validated product. It describes a production system that would preserve film state, turn directorial intent into explicit controls, compile those controls for different generation providers, and measure how closely generated outputs conform to the intended shot.
-
-No implementation, production benchmark, or claimed performance result is included at this stage. The proposed Cora Lab benchmark and all numerical targets remain future validation work.
+![Shot Check evaluating the same camera move against local capability fixtures](examples/shot-check/demo.gif)
 
 ## Start here
 
@@ -28,7 +22,7 @@ No implementation, production benchmark, or claimed performance result is includ
 | Plan a visual callback, match cut, or seamless loop using examples from 破在没杰 | [VALORANT Montage Editing Playbook · 无畏契约（瓦罗兰特）剪辑手册](docs/editing/valorant-montage-editing-playbook.md) · [Bilingual search index](docs/editing/valorant-montage-editing-index.json) |
 | Read in Chinese | [中文说明](README.zh-CN.md) |
 
-This is a research proposal, not an installable SDK. Feedback on camera conventions, continuity models, and measurable conformance is particularly welcome.
+The architecture describes a proposed production system. Feedback on camera conventions, continuity models, and measurable conformance is particularly welcome.
 
 ## The problem
 
@@ -147,7 +141,7 @@ These are experimental criteria, not reported results.
 
 ## Roadmap
 
-Implementation is intentionally deferred while provider capabilities continue to change rapidly. If the project resumes, the candidate sequence is:
+The full implementation is deferred while provider capabilities change. Shot Check exercises a small delivery decision in isolation. The proposed production roadmap is:
 
 1. **M0 — Foundations:** IDs, versioning, coordinate/time ADR, typed schemas, Scene Timeline, SQLite, and golden fixtures.
 2. **M1 — Blender runtime:** canonical camera round trips, staging, coarse rigs, IK/contact, and control renders.
@@ -162,7 +156,7 @@ The 12-week sequence in the v0.2 plan is a candidate planning frame, not a commi
 
 I am sharing this work openly because I do not see these ideas merely as something to possess, but as something I have received and am willing to share, test, refine, and develop with others exploring the future of generative filmmaking.
 
-Publishing the architecture now also makes its status honest: the research and system framing are ready to discuss, while implementation and production evidence remain deferred.
+Publishing the architecture now also makes its status honest: the research and system framing are ready to discuss, while the full system and production benchmark remain future work.
 
 > “What do you have that you did not receive?” — 1 Corinthians 4:7
 >
@@ -189,6 +183,8 @@ docs/
     valorant-montage-editing-index.json
 research/
   RELATED_WORK.md
+examples/shot-check/   # Browser, CLI, sample manifests and example license
+tests/                 # Preflight and command-line tests
 LICENSE_RECOMMENDATION.md
 ```
 
@@ -199,20 +195,8 @@ LICENSE_RECOMMENDATION.md
 - [Architecture — English](docs/ARCHITECTURE_EN.md)
 - [架构说明 — 中文](docs/ARCHITECTURE_ZH-CN.md)
 
-## License recommendation
+## Reuse and feedback
 
-No license has been asserted in this draft repository package. The recommended approach is:
+The original research package retains its [license recommendation](LICENSE_RECOMMENDATION.md). The new [Shot Check example](examples/shot-check/LICENSE) is licensed under Apache-2.0. The root ZIP is the historical v0.2 research package.
 
-- **CC BY 4.0** for documentation and diagrams; and
-- **Apache License 2.0** for future source code, if implementation begins.
-
-This dual-license structure keeps public research attributable while giving future code a conventional permissive license with an explicit patent grant. See [LICENSE_RECOMMENDATION.md](LICENSE_RECOMMENDATION.md). A real `LICENSE` file should be added only after the repository owner confirms the choice.
-
-## Suggested GitHub metadata
-
-- **Repository name:** `control-layer-for-generative-filmmaking`
-- **Description:** `Research architecture for a provider-agnostic control, continuity, and conformance layer for generative filmmaking.`
-- **Visibility:** Public
-- **Suggested topics:** `generative-video`, `filmmaking`, `blender`, `previs`, `camera-control`, `continuity`, `production-pipeline`, `ai-video`
-
-Contributions are welcome as discussion, evidence, critique, experiments, and corrections. Please distinguish verified behavior from proposed design and avoid presenting provider marketing claims as measured conformance.
+A short shot description, its required control, and an observed delivery mismatch make a reproducible [control report](https://github.com/yct8964-web/control-layer-for-generative-filmmaking/issues/new?template=control.yml). Contributions are welcome as discussion, evidence, critique, experiments, and corrections.

@@ -1,0 +1,17 @@
+name: Control or continuity example
+description: Discuss a control against a reproducible shot
+body:
+  - type: textarea
+    id: shot
+    attributes:
+      label: Shot intent and required control
+      description: An invented shot and a minimal JSON fixture work well.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected delivery and observed behavior
+      description: Distinguish a provider claim, a local fixture, and a measured shot.
+    validations:
+      required: true

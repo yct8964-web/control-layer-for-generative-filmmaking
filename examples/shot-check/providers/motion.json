@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "id": "mock-motion",
+  "capabilities": { "camera.path": "native", "focus.distance": "native" }
+}

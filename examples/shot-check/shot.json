@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "gate-entrance / 020",
+  "constraints": [
+    { "control": "camera.path", "priority": "HARD" },
+    { "control": "focus.distance", "priority": "SOFT" },
+    { "control": "light.direction", "priority": "FREE" }
+  ]
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Check a shot's required camera and focus controls against a mock provider before submitting a job.">
+<link rel="icon" href="icon.png" type="image/png"><title>Shot Check — LOST FRAME</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="https://github.com/yct8964-web">LOST FRAME</a><nav><a href="https://github.com/yct8964-web/control-layer-for-generative-filmmaking">Research</a><a href="https://github.com/yct8964-web/control-layer-for-generative-filmmaking/blob/main/examples/shot-check/README.zh-CN.md" lang="zh">中文指南</a></nav></header>
+<main>
+<section class="intro"><h1>Shot Check</h1><p>Can the provider carry the shot?<br>Test a control list before a generation job.</p></section>
+<div class="tools">
+<section><h2>Shot intent</h2><label for="shot">Constraint manifest · JSON</label><textarea id="shot" spellcheck="false" rows="15"></textarea><div class="inputs"><label for="provider">Mock provider</label><select id="provider"><option value="prompt">Prompt only</option><option value="motion">Motion controls</option></select></div><button id="reset" type="button">Restore example</button></section>
+<section class="decision"><h2>Delivery check</h2><p class="status" id="status" role="status">Loading…</p><p id="error" role="alert"></p><div id="evidence" hidden><table><thead><tr><th>Control</th><th>Priority</th><th>Delivery</th><th>Decision</th></tr></thead><tbody id="rows"></tbody></table><button id="download" type="button">Download report</button></div><p class="note">Both providers are local fixtures. This checks declared capabilities before generation. It does not measure the finished shot.</p></section>
+</div>
+</main>
+<footer><a href="https://lostframe.site">lostframe.site</a><a href="https://github.com/yct8964-web/control-layer-for-generative-filmmaking/issues">Discuss a control</a></footer>
+<script type="module" src="app.mjs"></script></body></html>

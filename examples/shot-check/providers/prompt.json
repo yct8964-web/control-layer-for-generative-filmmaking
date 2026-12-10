@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "id": "mock-prompt",
+  "capabilities": { "camera.path": "unsupported", "focus.distance": "emulated" }
+}
