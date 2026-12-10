@@ -1,6 +1,14 @@
+<div align="center">
+
 # Control Layer for Generative Filmmaking
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+**From director intent to verifiable shot control.**
+
+![Status](https://img.shields.io/badge/status-research-black) ![Version](https://img.shields.io/badge/architecture-v0.2-555555)
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [Architecture](docs/ARCHITECTURE_EN.md) · [Related work](research/RELATED_WORK.md) · [LOST FRAME](https://lostframe.site)
+
+</div>
 
 > A research architecture for a provider-agnostic production control layer between director intent and generative video systems.
 
@@ -9,6 +17,17 @@
 This repository publishes the v0.2 project plan for a proposed **Control Layer for Generative Filmmaking**. It is not a new video foundation model and it is not a validated product. It describes a production system that would preserve film state, turn directorial intent into explicit controls, compile those controls for different generation providers, and measure how closely generated outputs conform to the intended shot.
 
 No implementation, production benchmark, or claimed performance result is included at this stage. The proposed Cora Lab benchmark and all numerical targets remain future validation work.
+
+## Start here
+
+| I want to… | Read |
+| --- | --- |
+| Understand the system design | [Architecture](docs/ARCHITECTURE_EN.md) |
+| Review the full research proposal | [Project plan v0.2](docs/PROJECT_PLAN_v0.2_EN.md) |
+| Compare existing approaches | [Related work](research/RELATED_WORK.md) |
+| Read in Chinese | [中文说明](README.zh-CN.md) |
+
+This is a research proposal, not an installable SDK. Feedback on camera conventions, continuity models, and measurable conformance is particularly welcome.
 
 ## The problem
 
@@ -142,10 +161,12 @@ The 12-week sequence in the v0.2 plan is a candidate planning frame, not a commi
 
 I am sharing this work openly because I do not see these ideas merely as something to possess, but as something I have received and am willing to share, test, refine, and develop with others exploring the future of generative filmmaking.
 
-Publishing the architecture now also makes its status honest: the research and system framing are ready to discuss, while implementation and production evidence remain deferred.What do you have that you did not receive?”
-— 1 Corinthians 4:7
-“Freely ye have received, freely give.”
-— Matthew 10:8
+Publishing the architecture now also makes its status honest: the research and system framing are ready to discuss, while implementation and production evidence remain deferred.
+
+> “What do you have that you did not receive?” — 1 Corinthians 4:7
+>
+> “Freely ye have received, freely give.” — Matthew 10:8
+
 ## Related work
 
 Existing work already demonstrates important parts of the control-delivery path, especially Blender blockouts, camera previs, reference video, motion guidance, and provider adapters. This proposal does not claim to invent those techniques. Its intended contribution is the production-state layer around them: canon, shared scene time, continuity relations, Rich IR, conformance, dependency tracking, manifests, and approval history.
